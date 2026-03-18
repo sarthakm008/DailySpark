@@ -4,7 +4,7 @@ import LikedQuotes from './components/LikedQuotes';
 import SearchBar from './components/SearchBar';
 import './App.css';
 
-const API_URL = '/api/quotes/random';
+const API_URL = 'https://dummyjson.com/quotes/random';
 const STORAGE_KEY = 'motivation_liked_quotes';
 
 function App() {
