@@ -1,0 +1,95 @@
+/* ── Liked Quotes List ──────────────────────────────────── */
+.liked-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.liked-item {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  transition: var(--transition);
+  cursor: default;
+}
+
+.liked-item:hover {
+  transform: translateX(4px);
+  background: var(--card-hover);
+}
+
+.liked-item-bar {
+  width: 4px;
+  flex-shrink: 0;
+  background: linear-gradient(180deg, #a78bfa, #f472b6);
+}
+
+.liked-item-body {
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.liked-quote-text {
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  line-height: 1.65;
+  font-style: italic;
+}
+
+.liked-quote-author {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.03em;
+}
+
+/* ── Remove Button ── */
+.btn-remove {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  padding: 0.5rem;
+  margin: auto 0.75rem auto auto;
+  cursor: pointer;
+  transition: var(--transition);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.btn-remove:hover {
+  background: rgba(255, 107, 107, 0.15);
+  color: var(--error);
+  transform: scale(1.1);
+}
+
+/* ── Empty / No Results ── */
+.liked-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.liked-empty span {
+  font-size: 2rem;
+}
+
+.liked-empty strong {
+  color: var(--accent);
+}
